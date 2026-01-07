@@ -1,0 +1,45 @@
+body {/**Selecteur de balise ou d'élément**/
+    font-family: Arial, Helvetica, sans-serif;/*Police de caractères*/
+    background-color: #f4f4f4;/*Couleur de fond*/
+    padding: 20px;/*Espacement intérieur*/
+
+}
+.container {/**Selecteur de classe**/
+    background: white;/*Couleur de fond*/
+    padding: 20px;/*Espacement intérieur*/
+    max-width: 600px;/*Largeur maximale*/
+    margin: auto;/*Centrer horizontalement*/
+    border-radius: 10px;/*Coins arrondis*/
+    box-shadow: 0 0 10px #aaa;/*Ombre portée*/
+}
+h1{
+    text-align: center;/*Centrer le texte*/
+}
+input,textarea,button{
+    width : 100%;/*Largeur complète*/
+    margin-bottom: 10px;/*espace externe vers le bas*/
+    padding: 10px;/*Espacement intérieur*/
+    box-sizing: border-box;/*Inclure le padding dans la largeur*/
+    border: 1px solid #ccc;/*Ajoute une bordure lisible*/
+    border-radius: 5px;/*Coins arrondis(arrondir les bords)*/
+}
+.btn {
+    cursor: pointer;
+}
+.btn:hover{
+    font-weight:bold;
+    background-color:#797676;
+    color: blue;
+}
+.error{
+    color: red;/*Couleur du texte*/
+}
+.success{
+    color: green;/*Couleur du texte*/
+}
+pre{
+    background: #eee;/*Couleur de fond*/
+    padding: 10px;/*Espacement intérieur*/
+    border-radius: 5px;/*Coins arrondis*/
+    white-space: pre-wrap;/*Barre de défilement horizontale si nécessaire*/
+}
